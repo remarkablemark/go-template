@@ -83,19 +83,6 @@ Remove build artifacts:
 make clean
 ```
 
-## Project structure
-
-```
-.
-├── .github/workflows/*.yml  # CI workflows (lint, test)
-├── .golangci.yml            # golangci-lint configuration
-├── main.go                  # Program entry point
-├── main_test.go             # Unit tests
-├── Makefile                 # Common development tasks
-├── go.mod                   # Module definition and tool dependencies
-└── go.sum                   # Dependency checksums
-```
-
 ## License
 
 [MIT](LICENSE)
