@@ -14,9 +14,6 @@ jobs:
         uses: actions/setup-go@v7
         with:
           go-version-file: go.mod
-          cache: false
 
       - name: Run lint
         uses: golangci/golangci-lint-action@v10.0.0
-        with:
-          version: v2.16.0

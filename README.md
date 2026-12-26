@@ -5,7 +5,6 @@
 ## Requirements
 
 - [Go](https://go.dev/dl/) 1.27+
-- [golangci-lint](https://golangci-lint.run/docs/welcome/install/) (for `make lint`)
 
 ## Setup
 
@@ -66,7 +65,7 @@ Run tests with the race detector and coverage:
 make test
 ```
 
-Run golangci-lint:
+Run [golangci-lint](https://golangci-lint.run/):
 
 ```sh
 make lint
@@ -93,7 +92,8 @@ make clean
 ├── main.go                  # Program entry point
 ├── main_test.go             # Unit tests
 ├── Makefile                 # Common development tasks
-└── go.mod                   # Module definition
+├── go.mod                   # Module definition and tool dependencies
+└── go.sum                   # Dependency checksums
 ```
 
 ## License

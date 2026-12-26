@@ -1,7 +1,6 @@
 BINARY := go-template
 ARGS   ?=
 GO     ?= go
-LINT   ?= golangci-lint
 
 .PHONY: build run test lint fmt clean
 
@@ -15,7 +14,7 @@ test:
 	$(GO) test -race -cover ./...
 
 lint:
-	$(LINT) run
+	$(GO) tool golangci-lint run
 
 fmt:
 	$(GO) fmt ./...
