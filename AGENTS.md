@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Development guidelines for this Go project template (Go 1.27+).
+Development guidelines for this Go project template (Go 1.27+)
 
 ## Quick Start
 
@@ -26,7 +26,7 @@ make clean  # Remove bin/
 - Format Go code with `gofmt`
 - Prefer the standard library over adding runtime dependencies
 - Run `go mod tidy` after changing dependencies
-- Keep main concise; put testable logic in small functions.
+- Keep main concise; put testable logic in small functions
 - Keep changes focused and avoid editing generated files by hand
 
 ## Testing
