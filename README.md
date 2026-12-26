@@ -1,2 +1,7 @@
 # go-template
-🐹 Go template
+
+🐹 Go template.
+
+## License
+
+[MIT](LICENSE)
